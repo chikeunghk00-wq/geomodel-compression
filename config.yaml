@@ -1,0 +1,5 @@
+zstd_level: 19
+zstd_window_log: 27
+significant_digits: 6
+shuffle_step: 8
+min_shuffle_size: 65536

@@ -1,0 +1,8 @@
+{
+  "team": "TomskPolitechnical",
+  "task": "SmartModelCompression",
+  "compress": "compress.py",
+  "decompress": "decompress.py",
+  "python": "3.10+",
+  "dependencies": ["pyzstd"]
+}
